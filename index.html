@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nguyen Y Bin — DevOps Engineer CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 9mm 10mm;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body { background: #e8e8e8; }
+
+    body {
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.7pt;
+      line-height: 1.3;
+      color: #111;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 12px auto;
+      padding: 9mm 10mm;
+      background: #fff;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    a { color: #0b57d0; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      border-bottom: 2.2px solid #111;
+      padding-bottom: 5px;
+      margin-bottom: 6px;
+    }
+
+    header h1 {
+      font-size: 17.5pt;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.08;
+      text-transform: uppercase;
+    }
+
+    header .title {
+      font-size: 10.5pt;
+      font-weight: 700;
+      margin-top: 1px;
+    }
+
+    header .subtitle {
+      font-size: 8pt;
+      font-weight: 600;
+      color: #333;
+      margin-top: 1px;
+    }
+
+    header .contact {
+      margin-top: 3px;
+      font-size: 8pt;
+      line-height: 1.38;
+    }
+
+    section { margin-bottom: 5.5px; }
+
+    h2 {
+      font-size: 9.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1.4px solid #222;
+      padding-bottom: 1px;
+      margin-bottom: 3px;
+    }
+
+    .summary p {
+      font-size: 8.4pt;
+      text-align: justify;
+      line-height: 1.32;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 2px 7px;
+      align-items: start;
+    }
+
+    .skills-grid .label {
+      font-weight: 800;
+      font-size: 8.1pt;
+    }
+
+    .skills-grid .val {
+      font-size: 8.1pt;
+      line-height: 1.32;
+    }
+
+    .job, .proj { margin-bottom: 4.5px; }
+
+    .job-head, .proj-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .job-head .role,
+    .proj-head .name {
+      font-weight: 800;
+      font-size: 8.8pt;
+    }
+
+    .job-head .meta,
+    .proj-head .meta {
+      font-size: 7.8pt;
+      font-weight: 700;
+      white-space: nowrap;
+      color: #222;
+    }
+
+    .job-sub {
+      font-size: 7.9pt;
+      margin: 0.5px 0 1.5px;
+      color: #333;
+      font-weight: 600;
+    }
+
+    ul {
+      margin: 0 0 0 12.5px;
+      padding: 0;
+    }
+
+    li {
+      font-size: 8.15pt;
+      line-height: 1.28;
+      margin-bottom: 1px;
+    }
+
+    .proj-desc {
+      font-size: 8.1pt;
+      margin: 0.5px 0 1px;
+      line-height: 1.28;
+    }
+
+    .cols {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 0 10px;
+    }
+
+    .cols section { margin-bottom: 4px; }
+
+    .tight li { font-size: 7.9pt; margin-bottom: 1.2px; }
+
+    .edu-line { font-size: 8.2pt; line-height: 1.35; }
+
+    @media print {
+      html, body { background: #fff; }
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Nguyen Y Bin</h1>
+      <div class="title">DevOps Engineer</div>
+      <div class="subtitle">Backend · Node.js · GCP / AWS · CI/CD · Containers · SRE-minded</div>
+      <div class="contact">
+        <b>Email:</b> nguyenybin2015@gmail.com &nbsp;|&nbsp;
+        <b>Phone:</b> (+84) 788 77 9029 &nbsp;|&nbsp;
+        <b>GitHub:</b> <a href="https://github.com/Nguyenybin2015">github.com/Nguyenybin2015</a> &nbsp;|&nbsp;
+        <b>Portfolio:</b> <a href="https://www.nibies.space">nibies.space</a> &nbsp;|&nbsp;
+        <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/nguyen-y-bin-0309">linkedin.com/in/nguyen-y-bin-0309</a><br />
+        <b>Location:</b> Ho Chi Minh City, Vietnam &nbsp;·&nbsp; <b>Open to:</b> On-site / Hybrid / Remote
+      </div>
+    </header>
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>
+        <b>DevOps and backend engineer</b> with hands-on ownership of production systems from application code to cloud delivery.
+        Experienced in <b>Node.js</b> (NestJS, Express, Koa), relational and search data stores, background workers, and object storage.
+        At <b>Estuary Solutions</b>, contributed to e-commerce and loyalty platforms with <b>350k+ active users</b> on loyalty.
+        Operates live GCP products: <a href="https://wordfight.online"><b>WordFight</b></a> (<b>10k+ active users</b> — Cloud Run, Artifact Registry, Firebase Hosting, Cloudflare)
+        and <a href="https://ezpic.one"><b>Ezpic</b></a> (Cloud Run, Compute Engine Spot, Firebase Hosting).
+        Comfortable with <b>Docker / Swarm / Kubernetes</b>, <b>GitHub Actions</b>, <b>Terraform</b>, observability (Prometheus, Grafana, ELK), and startup cloud ops on <b>GCP + Cloudflare</b>
+        (including startup credits: Google Cloud <b>2000 USD</b>, Cloudflare for Startups <b>10000 USD</b> at Builden).
+        Focus: reliable deploys, operable services, and cost-aware infrastructure.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="label">Backend</div>
+        <div class="val">
+          <b>Node.js</b> — NestJS, Express, Koa, Bun · <b>JavaScript / TypeScript</b> · <b>Python</b> ·
+          REST APIs, auth/authorization, RBAC ·
+          <b>PostgreSQL</b>, MySQL, <b>Elasticsearch</b>, Redis · TypeORM, Sequelize ·
+          Redis Pub/Sub, MQTT, <b>Apache Kafka</b>, RabbitMQ · Bull Queue, cron jobs
+        </div>
+        <div class="label">DevOps / Cloud</div>
+        <div class="val">
+          <b>Docker</b>, Docker Compose, <b>Docker Swarm</b>, <b>Kubernetes</b> ·
+          <b>GCP</b>: Cloud Run, Compute Engine (Spot), Artifact Registry, Firebase Hosting ·
+          <b>AWS</b>: S3, EC2, Lambda · MinIO · <b>Cloudflare</b> (DNS / CDN / edge) ·
+          <b>CI/CD</b>: GitHub Actions, ArgoCD · <b>IaC</b>: Terraform ·
+          <b>Observability</b>: Prometheus, Grafana, ELK Stack · multi-env promotion patterns
+        </div>
+        <div class="label">Additional</div>
+        <div class="val">
+          React, Next.js, React Native, Vite, Tailwind CSS · Supabase, Auth0, Stripe · Prisma ·
+          Git, Postman, Swagger · Streamlit · OCR / Document AI · AI chat &amp; insights ·
+          <b>Vietnamese</b> (native) · <b>English</b> (professional)
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="role">Co-founder &amp; CTO · <a href="http://builden.com.vn/">Builden</a></span>
+          <span class="meta">04/2026 – Present · HCMC</span>
+        </div>
+        <p class="job-sub">Technical leadership for an AI application studio — product backends, cloud, and delivery standards</p>
+        <ul>
+          <li>Define technical architecture and delivery standards for multi-client AI products; own service boundaries, environments, and release habits</li>
+          <li>Design <b>GCP-oriented</b> cloud layout for studio workloads; align hosting, edge, and app services for fast iteration</li>
+          <li>Secured and apply startup cloud credits: <b>Google Cloud 2000 USD</b> and <b>Cloudflare for Startups 10000 USD</b> for production hosting, edge, and cloud usage</li>
+          <li>Establish <b>CI/CD</b>, environment separation (dev / staging / prod patterns), containerized runtimes, secrets/config handling, and basic observability</li>
+          <li>Coordinate product and engineering priorities so infrastructure supports reliable client delivery, not only feature code</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="role">Full Stack Engineer · <a href="https://www.stitchcrm.services/">Stitch Digital Solutions Limited</a></span>
+          <span class="meta">11/2025 – Present · Hong Kong · Remote</span>
+        </div>
+        <p class="job-sub">
+          <b>Stitch CRM Platform</b> — multi-tenant CRM for bespoke tailoring (clients, measurements, orders, fabrics, suppliers) · Thailand &amp; Hong Kong ·
+          Stack: <b>React + TypeScript + Vite</b>, <b>Express + Prisma + PostgreSQL</b>, Supabase, Auth0, Stripe, Redis, Google Cloud (Storage, Vision / Document AI, Batch)
+        </p>
+        <ul>
+          <li><b>CRM domain:</b> clients &amp; body measurements, order lifecycle, fabric library/collections, supplier flows, calendar, team/RBAC, multi-language (EN / TH / zh-HK)</li>
+          <li><b>AI Chatbot:</b> chat orchestrator, intent parsing, query/actions on CRM data, conversation history, i18n, AI usage/credit tracking and provider config</li>
+          <li><b>AI Insights:</b> business insights engine and insights UI — analytics aggregation for tailoring operations (orders, clients, revenue-style signals)</li>
+          <li><b>OCR import:</b> bulk order/measurement document pipeline (Google Document AI / Form Parser + LLM structuring, image preprocessing, field resolution to tenant configs, review of provisional clients, Cloud Batch workers)</li>
+          <li>Backend APIs on <b>Express/TypeScript</b>; frontend modules in React; <b>GCS</b> for files; Redis caching; staging/production deploy scripts on <b>GCP</b>; CI/CD and monitoring for remote delivery</li>
+          <li>Collaborate with product and BI across distributed teams; ship incremental CRM and AI features safely to production</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="role">Backend Developer · <a href="https://estuary.solutions/">Estuary Solutions</a></span>
+          <span class="meta">04/2024 – Present · HCMC · On-site · Full-time</span>
+        </div>
+        <p class="job-sub">Production e-commerce, loyalty, and industrial logistics systems</p>
+        <ul>
+          <li>Develop and maintain e-commerce platforms, loyalty programs, and industrial tracking systems serving <b>350k+ and 40k+ active users</b> on loyalty</li>
+          <li>Build core loyalty and logistic tracking features: member registration/OTP authentication, referral program, QR code promotional scanning, point-to-product redemptions, real-time leaderboard aggregation, lucky wheel and cooking gamification engines, checkout queues, order return/refund pipelines, dynamic QR code identification, and industrial scanner SDK integrations</li>
+          <li>Design and implement REST APIs with <b>NestJS</b>, <b>Express</b>, <b>Koa</b>, and <b>Sequelize</b>; collaborate with product, business, and QA in Agile delivery</li>
+          <li>Run high-throughput background processing with <b>Bull/BullMQ</b> and scheduled cron jobs; isolate client API runtimes from async worker/task schedulers to prevent bottlenecks, and build resilient Google Drive CSV sync workers</li>
+          <li>Optimize database schemas and queries on <b>PostgreSQL</b>, <b>MySQL</b>, and <b>Elasticsearch</b> to handle intensive user logs, checkout transaction queues, and production batch lots</li>
+          <li>Integrate object storage (<b>AWS S3</b>, <b>MinIO</b>, blob storage patterns); apply <b>Docker</b> and <b>Kubernetes</b> for packaging and deployment</li>
+          <li>Build internal utilities in <b>Python (Streamlit)</b> for operational and business workflows</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="role">Freelance Backend Developer &amp; Research Assistant · Self-employed &amp; Vietnam Aviation Academy</span>
+          <span class="meta">08/2023 – 03/2024</span>
+        </div>
+        <ul>
+          <li>Deliver backend solutions for small businesses using <b>Node.js</b> and <b>Python</b></li>
+          <li>Participate in technology competitions and IoT innovation projects; research ML applications for aviation systems</li>
+          <li>Develop prototypes for <b>Smart Airport</b> passenger support and <b>Smart Drowning Rescue</b>; Smart Airport covered by <b>VnExpress</b></li>
+          <li>Collaborate on funded research projects and technical publications</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="role">Backend Developer · ePlus Technology Solutions</span>
+          <span class="meta">04/2023 – 07/2023 · HCMC · On-site</span>
+        </div>
+        <ul>
+          <li>Implement REST APIs for authentication, <b>two-factor authentication (2FA)</b>, and banking-related services</li>
+          <li>Implement <b>role-based access control (RBAC)</b> and user authorization; design and maintain <b>MySQL</b> schemas</li>
+          <li>Perform data crawling and web scraping with anti-bot considerations</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">1. Stitch CRM Platform — <a href="https://www.stitchcrm.services/">stitchcrm.services</a></span>
+          <span class="meta">Work · Production · Tailoring CRM</span>
+        </div>
+        <p class="proj-desc">
+          Multi-tenant <b>CRM for bespoke tailoring</b> (Stitch Digital) serving Thailand and Hong Kong. Manages clients, customizable body measurements, order lifecycles, fabric collections, and suppliers.
+          AI integration features an in-product <b>AI chatbot</b> (orchestrator + intent/query over CRM data), <b>AI business insights</b> dashboards, and an <b>OCR order/measurement import</b> pipeline
+          (Document AI / Vision, field mapping to tenant configs, bulk jobs, review queues). Built as React (Vite) + Express/Prisma/PostgreSQL with Supabase, Auth0, Stripe, Redis, and GCP services.
+        </p>
+        <ul>
+          <li><b>Product:</b> Tailoring CRM + BI dashboard with custom multi-tenant field/section configurations and multi-language support (EN / TH / zh-HK).</li>
+          <li><b>AI Chatbot:</b> Real-time chat orchestrator with custom intent parsing, direct CRM queries/actions, conversational history retention, and LLM provider token usage tracking.</li>
+          <li><b>AI Insights:</b> Business intelligence analytics engine and reporting interface to aggregate operational metrics (orders, client retention, revenues).</li>
+          <li><b>OCR Import:</b> High-throughput document ingestion pipeline utilizing Google Document AI (Form Parser) + LLM parser, image preprocessing (sharpness/quality checks), field resolution matching tenant configurations, and Cloud Batch background queues.</li>
+          <li><b>Stack:</b> React, TypeScript, Vite, Express, Prisma, PostgreSQL, Supabase, Auth0, Stripe, Redis, GCS, Google Cloud Vision, Document AI, Cloud Batch, Docker</li>
+        </ul>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">2. High-Traffic Loyalty & Gamification Platform</span>
+          <span class="meta">Work · Production · Loyalty System</span>
+        </div>
+        <p class="proj-desc">
+          Enterprise loyalty platform serving <b>350k+ active users</b> (work project at Estuary Solutions) with automated promotional campaigns, gamification engines, and gift trades.
+          Architecture separates client APIs from heavy background queues and schedulers using a multi-service structure to prevent bottlenecks.
+        </p>
+        <ul>
+          <li><b>Product:</b> Lucky wheel spin mini-games, dynamic leaderboards, OTP verification flows, QR code coupon scanning, and points-to-gifts redemptions.</li>
+          <li><b>Architecture:</b> Custom cron task runners, isolated client and worker backend nodes, and Telegram webhook/logging setups.</li>
+          <li><b>Stack:</b> NestJS, TypeScript, PostgreSQL, MySQL, Redis caching, Bull Queue, Docker, GitLab CI/CD</li>
+        </ul>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">3. E-Commerce & Loyalty Platform</span>
+          <span class="meta">Work · Production · E-commerce & Loyalty</span>
+        </div>
+        <p class="proj-desc">
+          Interactive loyalty and shopping application serving <b>40k active users</b> (work project at Estuary Solutions) featuring a custom cooking gamification engine, dynamic achievements, vouchers, and secure checkout pipelines.
+        </p>
+        <ul>
+          <li><b>Product:</b> In-app cooking mini-game loops, spin-the-wheel rewards, checkout queue controllers to mitigate concurrency spikes, and order returns/refunds tracking.</li>
+          <li><b>Architecture:</b> Monolithic Express core combined with Node-cron task runners, transaction-safe database pipelines via Sequelize, and multi-tenant webhook handlers.</li>
+          <li><b>Stack:</b> Node.js, Express, Sequelize, PostgreSQL, Redis caching, Bull Queue, Docker, GitLab CI/CD</li>
+        </ul>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">4. Industrial QR Tracking & Production Sync System</span>
+          <span class="meta">Work · Production · Logistics System</span>
+        </div>
+        <p class="proj-desc">
+          High-availability QR tracking and manufacturing integration system (work project at Estuary Solutions) ensuring uninterrupted production lines and seamless logistics tracking.
+        </p>
+        <ul>
+          <li><b>Product:</b> QR generation and scan tracking (supporting Zebra laser scanners and standard cameras), SAP catalog sync, batch lot tracing, and delivery order tracking.</li>
+          <li><b>Architecture:</b> CQRS-patterned NestJS API supporting multi-runtime execution (Node.js/Bun), resilient Google Drive API CSV import workers, and transaction-safe PostgreSQL database structures.</li>
+          <li><b>Stack:</b> NestJS, TypeScript, TypeORM, PostgreSQL, Redis, BullMQ, Google Drive API, Zebra Scanner SDKs, Docker, GitLab CI/CD</li>
+        </ul>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">5. WordFight — <a href="https://wordfight.online">wordfight.online</a></span>
+          <span class="meta">Live · GCP · <b>10k+ active users</b></span>
+        </div>
+        <p class="proj-desc">
+          Online multiplayer word game for Vietnamese and English: modes Nối từ (word chain), Vua Tiếng Việt, private rooms, levels, leaderboard, and timed matches.
+          Designed for browser play (no install), with realtime-style gameplay loops and progressive difficulty.
+        </p>
+        <ul>
+          <li><b>Product:</b> free-to-play word battles, rooms with friends, mastery levels, community leaderboard</li>
+          <li><b>Deploy:</b> <b>Cloud Run</b> (backend) · <b>Artifact Registry</b> (images) · <b>Firebase Hosting</b> (frontend) · <b>Cloudflare</b> (DNS/CDN)</li>
+          <li><b>Ops:</b> public production URL; container build → registry → Cloud Run → static host + edge</li>
+        </ul>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">6. Ezpic — <a href="https://ezpic.one">ezpic.one</a></span>
+          <span class="meta">Live · GCP</span>
+        </div>
+        <p class="proj-desc">
+          Web image utility suite: remove background, objects, people, watermarks; enhance, compress, and convert formats (JPG/PNG/WEBP), multi-language UI.
+          Built for one-step browser workflows (drag/drop, clipboard) without desktop install.
+        </p>
+        <ul>
+          <li><b>Product:</b> AI-assisted image editing tools for product shots, portraits, and ecommerce assets</li>
+          <li><b>Deploy:</b> <b>Cloud Run</b> (API/services) · <b>Compute Engine Spot</b> (heavier processing) · <b>Firebase Hosting</b> (web)</li>
+          <li><b>Ops:</b> hybrid serverless + Spot VMs for cost-efficient CPU/GPU-style image workloads</li>
+        </ul>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">7. Smart Airport Passenger Support</span>
+          <span class="meta">Research / IoT</span>
+        </div>
+        <p class="proj-desc">
+          Prototype smart guidance system for airport passengers: on-device + software stack to help wayfinding and passenger information, combining IoT hardware with LLM/chat assistance.
+          Featured in national media (<b>VnExpress</b>).
+        </p>
+        <ul>
+          <li><b>Product:</b> passenger-facing guidance prototype (kiosk / embedded board + web software)</li>
+          <li><b>Stack:</b> Next.js, Python, C++, Node.js, Tinker Board R2.0, E-ra IoT, LangChain, LLMs</li>
+          <li><b>Press:</b> <a href="https://vnexpress.net/sinh-vien-lam-hop-thong-minh-chi-dan-hanh-khach-o-san-bay-4732578.html">VnExpress article</a></li>
+        </ul>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">8. Smart Drowning Rescue Bracelet</span>
+          <span class="meta">Research / IoT</span>
+        </div>
+        <p class="proj-desc">
+          Safety system concept for drowning prevention: wearable/edge sensing with automatic buoy deployment logic and supporting software dashboard.
+        </p>
+        <ul>
+          <li><b>Product:</b> detect risk and trigger rescue buoy deployment workflow</li>
+          <li><b>Stack:</b> CNN/TensorFlow, Arduino, Next.js, C++, Python, Node.js, Tinker Board R2.0</li>
+          <li><b>Write-up:</b> <a href="https://fit.vaa.edu.vn/Public/Science/ViewPublicRe/Khoa_Cong_Nghe_Thong_Tin_Hoc_Vien_Hang_khong_Viet_Nam/lkJHTy@986.VAA">VAA FIT article</a></li>
+        </ul>
+      </div>
+
+      <!-- Hidden: Cafe POS System, AI Music Generation Platform
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">9. Cafe POS System</span>
+          <span class="meta">Team of 3 · POS System</span>
+        </div>
+        <p class="proj-desc">
+          Multi-tenant point-of-sale system designed for cafe chains with real-time order processing, inventory tracking, role-based access control, and branch-level performance analytics.
+        </p>
+        <ul>
+          <li><b>Product:</b> Multi-tenant POS, real-time ordering, queue sync, inventory management, role management</li>
+          <li><b>Stack:</b> NestJS, Python, Next.js, React Native, Docker Swarm, GitHub Actions, Terraform, PostgreSQL Replication, Prometheus, Grafana, ELK Stack</li>
+        </ul>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">10. AI Music Generation Platform</span>
+          <span class="meta">Team of 4 · Generative AI SaaS</span>
+        </div>
+        <p class="proj-desc">
+          SaaS platform enabling automated music generation and customization from textual prompts, featuring asymmetric worker queues for intensive audio model processing and public model hosting integrations.
+        </p>
+        <ul>
+          <li><b>Product:</b> Generative music, user prompts, audio background processing, credit/token system, asset store</li>
+          <li><b>Stack:</b> NestJS, Python, Flask, Next.js, React Native, Docker Swarm, GitHub Actions, Apache Kafka, Stable Diffusion, AWS S3, PostgreSQL, Redis, Hugging Face</li>
+        </ul>
+      </div>
+      -->
+    </section>
+
+    <div class="cols">
+      <section>
+        <h2>Education</h2>
+        <p class="edu-line">
+          <b>Vietnam Aviation Academy</b> · Ho Chi Minh City, Vietnam<br />
+          Bachelor’s track — <b>Information Technology</b><br />
+          <b>09/2022 – 10/2025</b>
+        </p>
+      </section>
+
+      <section>
+        <h2>Certifications</h2>
+        <ul class="tight">
+          <li>
+            <a href="https://www.skills.google/public_profiles/1f49a6a4-bff5-43b1-9512-105087f32a80/badges/23801352"><b>Google Cloud Fundamentals: Core Infrastructure</b></a>
+            — Google · 04/2026 · ID 23801352
+          </li>
+          <li>
+            <a href="https://www.skills.google/public_profiles/1f49a6a4-bff5-43b1-9512-105087f32a80/badges/23801468"><b>Developing a Google SRE Culture</b></a>
+            — Google · 04/2026 · ID 23801468
+          </li>
+          <li>
+            <a href="https://verify.skilljar.com/c/re78ht8rutgx"><b>Claude Code in Action</b></a>
+            — Anthropic Education · 02/2026
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section>
+      <h2>Awards &amp; activities</h2>
+      <ul class="tight">
+        <li>Featured in <b>VnExpress</b> for the Smart Airport project (national media coverage)</li>
+        <li><b>Potential Prize</b>, IoT Innovation Contest 2024, Nguyen Tat Thanh University</li>
+        <li>Speaker, Arduino Workshop at Youth Science Club, Vietnam Aviation Academy</li>
+        <li>Research Assistant, Vietnam Aviation Academy — ML applications and technical publications</li>
+        <li>Technical Member &amp; Executive Board, Youth Science Club — workshops and project coordination</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

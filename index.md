@@ -1,13 +1,14 @@
 # Nguyen Y Bin
 
-**DevOps Engineer**
+**DevOps Engineer**  
+Backend · Node.js · GCP / AWS · CI/CD · Containers · SRE-minded
 
-nguyenybin2015@gmail.com | (+84) 788 77 9029 | [GitHub](https://github.com/Nguyenybin2015) | [Portfolio](https://www.nibies.space) | [LinkedIn](https://www.linkedin.com/in/nguyen-y-bin-%EF%B8%8E0309/)  
+nguyenybin2015@gmail.com | (+84) 788 77 9029 | [GitHub](https://github.com/Nguyenybin2015) | [Portfolio](https://www.nibies.space) | [LinkedIn](https://www.linkedin.com/in/nguyen-y-bin-0309)  
 Ho Chi Minh City, Vietnam · On-site / Hybrid / Remote
 
 ## Summary
 
-Backend and DevOps engineer focused on Node.js systems, scalable web apps, and cloud infrastructure. Built e-commerce and loyalty backends (loyalty: 350k+ active users). Live products on GCP: [wordfight.online](https://wordfight.online) (10k+ active users), [ezpic.one](https://ezpic.one).
+DevOps and backend engineer with hands-on ownership of production systems from application code to cloud delivery. Experienced in Node.js (NestJS, Express, Koa), relational and search data stores, background workers, and object storage. At Estuary Solutions, contributed to e-commerce and loyalty platforms with **350k+ active users** on loyalty. Operates live GCP products: [WordFight](https://wordfight.online) (**10k+ active users** — Cloud Run, Artifact Registry, Firebase Hosting, Cloudflare) and [Ezpic](https://ezpic.one) (Cloud Run, Compute Engine Spot, Firebase Hosting). Comfortable with Docker / Swarm / Kubernetes, GitHub Actions, Terraform, observability (Prometheus, Grafana, ELK), and startup cloud ops on GCP + Cloudflare (Builden credits: Google Cloud **2000 USD**, Cloudflare for Startups **10000 USD**). Focus: reliable deploys, operable services, and cost-aware infrastructure.
 
 ---
 
@@ -17,6 +18,7 @@ Backend and DevOps engineer focused on Node.js systems, scalable web apps, and c
 
 - Node.js (NestJS, Express, Koa, Bun)
 - Languages: JavaScript, TypeScript, Python
+- REST APIs, authentication/authorization, RBAC
 - Databases: PostgreSQL, MySQL, Elasticsearch, Redis
 - ORMs: TypeORM, Sequelize
 - Message brokers: Redis Pub/Sub, MQTT, Apache Kafka, RabbitMQ
@@ -25,16 +27,18 @@ Backend and DevOps engineer focused on Node.js systems, scalable web apps, and c
 ### DevOps and Cloud
 
 - Containers: Docker, Docker Compose, Docker Swarm, Kubernetes
-- Cloud: GCP (Cloud Run, Compute Engine Spot, Artifact Registry, Firebase Hosting), AWS (S3, EC2, Lambda), MinIO
-- Edge / hosting: Cloudflare, Firebase Hosting
+- GCP: Cloud Run, Compute Engine Spot, Artifact Registry, Firebase Hosting
+- AWS: S3, EC2, Lambda; MinIO
+- Edge / hosting: Cloudflare (DNS / CDN / edge)
 - CI/CD: GitHub Actions, ArgoCD
 - Monitoring: Prometheus, Grafana, ELK Stack
-- IaC: Terraform
+- IaC: Terraform; multi-env promotion patterns
 
 ### Additional
 
-- Frontend: React, Next.js, React Native, Tailwind CSS
-- Tools: Git, Postman, Swagger, Supabase
+- Frontend: React, Next.js, React Native, Vite, Tailwind CSS
+- Tools: Git, Postman, Swagger, Supabase, Auth0, Stripe, Prisma, Streamlit
+- OCR / Document AI, AI chatbots, business insights
 - Languages: Vietnamese (native), English (professional)
 
 ---
@@ -42,115 +46,121 @@ Backend and DevOps engineer focused on Node.js systems, scalable web apps, and c
 ## Experience
 
 ### Co-founder and CTO · [Builden](http://builden.com.vn/)
-
 **04/2026 - Present** · Ho Chi Minh City, Vietnam
 
-- Lead tech for an AI app studio: architecture, GCP setup, delivery
-- Cloud credits: Google Cloud 2000 USD; Cloudflare for Startups 10000 USD
-- Set up CI/CD, environments, monitoring
-- Containerize services; manage config, secrets, storage
+Technical leadership for an AI application studio — product backends, cloud, and delivery standards.
 
-<!-- Temporarily hidden — BASO Technologies
-### Founder · BASO Technologies (Motorcycle Rescue Platform)
-**02/2026 - Present** · Ho Chi Minh City, Vietnam
-
-- Backend/platform for motorcycle rescue marketplace
-- Plan service boundaries, data, and ops for dispatch/support
--->
+- Define technical architecture and delivery standards for multi-client AI products; own service boundaries, environments, and release habits
+- Design GCP-oriented cloud layout for studio workloads; align hosting, edge, and app services for fast iteration
+- Secured and apply startup cloud credits: Google Cloud **2000 USD** and Cloudflare for Startups **10000 USD** for production hosting, edge, and cloud usage
+- Establish CI/CD, environment separation (dev / staging / prod patterns), containerized runtimes, secrets/config handling, and basic observability
+- Coordinate product and engineering priorities so infrastructure supports reliable client delivery
 
 ### Full Stack Engineer · [Stitch Digital Solutions Limited](https://www.stitchcrm.services/)
-
 **11/2025 - Present** · Hong Kong SAR · Remote
 
-- Fullstack features for Stitch CRM and BI for bespoke tailoring (Thailand and Hong Kong)
-- Next.js and Express; Supabase for auth, realtime data, and storage
-- OCR and AI document pipelines for measurements and orders
-- Production CI/CD and monitoring; work with product and BI across distributed teams
+**Stitch CRM Platform** — multi-tenant CRM for bespoke tailoring (clients, measurements, orders, fabrics, suppliers). Thailand & Hong Kong.  
+Stack: **React + TypeScript + Vite**, **Express + Prisma + PostgreSQL**, Supabase, Auth0, Stripe, Redis, Google Cloud (Storage, Vision / Document AI, Batch).
+
+- **CRM domain:** clients & body measurements, order lifecycle, fabric library/collections, supplier flows, calendar, team/RBAC, multi-language (EN / TH / zh-HK)
+- **AI Chatbot:** chat orchestrator, intent parsing, query/actions on CRM data, conversation history, AI usage/credit tracking and provider config
+- **AI Insights:** business insights engine and Insights UI — analytics for tailoring operations (orders, clients, operational signals)
+- **OCR import:** bulk order/measurement document pipeline (Document AI / Form Parser + LLM structuring, image preprocessing, field resolution to tenant configs, provisional client review, Cloud Batch workers)
+- Backend APIs on Express/TypeScript; React frontend modules; GCS for files; Redis caching; staging/production deploy on GCP; CI/CD and monitoring for remote delivery
+- Collaborate with product and BI across distributed teams; ship incremental CRM and AI features to production
 
 ### Backend Developer · [Estuary Solutions](https://estuary.solutions/)
+**04/2024 - Present** · Ho Chi Minh City, Vietnam · On-site · Full-time
 
-**04/2024 - Present** · Ho Chi Minh City, Vietnam · On-site
+Production e-commerce, loyalty, and industrial logistics systems.
 
-- E-commerce and loyalty platforms; loyalty serving 350k+ active users
-- REST APIs with NestJS, Koa, and Express
-- Schemas and query optimization on PostgreSQL, MySQL, Elasticsearch
-- Bull Queue and cron for background jobs
-- AWS S3, MinIO; Docker and Kubernetes
-- Python (Streamlit) internal tools; Agile with product, business, and QA
+- Develop and maintain e-commerce platforms, loyalty programs, and industrial tracking systems serving **350k+ and 40k+ active users** on loyalty
+- Build core loyalty and logisitic tracking features: member registration/OTP authentication, referral program, QR code promotional scanning, point-to-product redemptions, real-time leaderboard aggregation, lucky wheel and cooking gamification engines, checkout queues, order return/refund pipelines, dynamic QR code identification, and industrial scanner SDK integrations
+- Design and implement REST APIs with NestJS, Express, Koa, and Sequelize; collaborate with product, business, and QA in Agile delivery
+- Run high-throughput background processing with Bull/BullMQ and scheduled cron jobs; isolate client API runtimes from async worker/task schedulers to prevent bottlenecks, and build resilient Google Drive CSV sync workers
+- Optimize database schemas and queries on PostgreSQL, MySQL, and Elasticsearch to handle intensive user logs, checkout transaction queues, and production batch lots
+- Integrate object storage (AWS S3, MinIO, blob storage patterns); apply Docker and Kubernetes for packaging and deployment
+- Build internal utilities in Python (Streamlit) for operational and business workflows
 
 ### Freelance Backend Developer and Research Assistant · Self-employed and Vietnam Aviation Academy
-
 **08/2023 - 03/2024**
 
-- Backend solutions for SMBs with Node.js and Python
-- Tech competitions and IoT projects
-- Research on ML for aviation systems
-- Prototypes: Smart Airport and Smart Drowning Rescue
-- Smart Airport featured on VnExpress
-- Funded research and technical publications
+- Deliver backend solutions for small businesses using Node.js and Python
+- Participate in technology competitions and IoT innovation projects; research ML applications for aviation systems
+- Develop prototypes for Smart Airport passenger support and Smart Drowning Rescue; Smart Airport covered by VnExpress
+- Collaborate on funded research projects and technical publications
 
-### Intern Backend Developer · ePlus Technology Solutions
-
+### Backend Developer · ePlus Technology Solutions
 **04/2023 - 07/2023** · Ho Chi Minh City · On-site
 
-- REST APIs for auth, 2FA, and banking-related services
-- RBAC and user authorization
-- MySQL schemas
-- Data crawling / scraping with anti-bot considerations
+- Implement REST APIs for authentication, two-factor authentication (2FA), and banking-related services
+- Implement role-based access control (RBAC) and user authorization; design and maintain MySQL schemas
+- Perform data crawling and web scraping with anti-bot considerations
 
 ---
 
 ## Projects
 
-### 1. WordFight — [wordfight.online](https://wordfight.online)
+### 1. Stitch CRM Platform — [stitchcrm.services](https://www.stitchcrm.services/)
+Multi-tenant **CRM for bespoke tailoring** (work project at Stitch Digital) serving Thailand and Hong Kong. Manages clients, customizable body measurements, order lifecycles, fabric collections, and suppliers.
+- **Product:** Tailoring CRM + BI dashboard with custom multi-tenant field/section configurations and multi-language support (EN / TH / zh-HK).
+- **AI Chatbot:** Real-time chat orchestrator with custom intent parsing, direct CRM queries/actions, conversational history retention, and LLM provider token usage tracking.
+- **AI Insights:** Business intelligence analytics engine and reporting interface to aggregate operational metrics (orders, client retention, revenues).
+- **OCR Import:** High-throughput document ingestion pipeline utilizing Google Document AI (Form Parser) + LLM parser, image preprocessing (sharpness/quality checks), field resolution matching tenant configurations, and Cloud Batch background queues.
+- **Stack:** React, TypeScript, Vite, Express, Prisma, PostgreSQL, Supabase, Auth0, Stripe, Redis, GCS, Google Cloud Vision, Document AI, Cloud Batch, Docker
 
-Online word game (Vietnamese / English). 10k+ active users. Live on GCP.
+### 2. High-Traffic Loyalty & Gamification Platform
+Enterprise loyalty system serving **350k+ active users** (work project at Estuary Solutions) with lucky wheel campaigns, engagement tracking, and product redemptions.
+- **Product:** Gamified reward systems, dynamic leaderboards, OTP verification flows, QR code coupon scanning, and points-to-gifts trading modules.
+- **Architecture:** Split client-facing APIs and heavy async worker runtimes using NestJS, custom cron task runners, and Telegram log/notification integrations.
+- **Stack:** NestJS, TypeScript, PostgreSQL, MySQL, Redis caching, Bull Queue, Docker, GitLab CI/CD
 
-- Cloud Run (backend)
-- Artifact Registry (images)
-- Firebase Hosting (frontend)
-- Cloudflare (DNS / CDN)
+### 3. Gamified E-Commerce & Loyalty Platform
+Interactive loyalty and shopping application serving **40k+ active users** (work project at Estuary Solutions) featuring a custom cooking gamification engine, vouchers, and secure checkout.
+- **Product:** In-app cooking mini-game loops, achievements, spin-the-wheel rewards, checkout queue controllers to mitigate concurrency spikes, and order returns/refunds tracking.
+- **Architecture:** Monolithic Express core combined with Node-cron task runners, transaction-safe database pipelines via Sequelize, and multi-tenant webhook handlers.
+- **Stack:** Node.js, Express, Sequelize, PostgreSQL, Redis caching, Bull Queue, Docker, GitLab CI/CD
 
-### 2. Ezpic — [ezpic.one](https://ezpic.one)
+### 4. Industrial QR Tracking & Production Sync System
+High-availability QR tracking and manufacturing integration system (work project at Estuary Solutions) ensuring uninterrupted production lines and seamless logistics tracking.
+- **Product:** QR generation and scan tracking (supporting Zebra laser scanners and standard cameras), SAP catalog sync, batch lot tracing, and delivery order tracking.
+- **Architecture:** CQRS-patterned NestJS API supporting multi-runtime execution (Node.js/Bun), resilient Google Drive API CSV import workers, and transaction-safe PostgreSQL database structures.
+- **Stack:** NestJS, TypeScript, TypeORM, PostgreSQL, Redis, BullMQ, Google Drive API, Zebra Scanner SDKs, Docker, GitLab CI/CD
 
-Image tools: remove background/objects, enhance, compress, convert. Live on GCP.
+### 5. WordFight — [wordfight.online](https://wordfight.online)
+Online multiplayer word game (Vietnamese / English): Nối từ, Vua Tiếng Việt, private rooms, levels, leaderboard, timed matches. **10k+ active users.** Browser-only, no install.
+- **Product:** free-to-play word battles and progressive mastery levels
+- **Deploy:** Cloud Run (backend) · Artifact Registry (images) · Firebase Hosting (frontend) · Cloudflare (DNS/CDN)
+- **Ops:** build → registry → Cloud Run → host → edge, public production URL
 
-- Cloud Run
-- Compute Engine Spot VMs
-- Firebase Hosting
+### 6. Ezpic — [ezpic.one](https://ezpic.one)
+Web image tools: remove background/objects/people/watermarks, enhance, compress, convert (JPG/PNG/WEBP), multi-language UI. Drag/drop and clipboard flows in the browser.
+- **Product:** AI-assisted image editing for product shots, portraits, ecommerce assets
+- **Deploy:** Cloud Run · Compute Engine Spot VMs · Firebase Hosting
+- **Ops:** hybrid serverless containers + Spot VMs for cost-efficient heavy image processing
 
-### 3. Smart Airport Passenger Support
+### 7. Smart Airport Passenger Support
+Prototype smart guidance for airport passengers (team of 5): IoT hardware + software/LLM assistance for wayfinding and passenger info. Featured on VnExpress.
+- **Product:** passenger-facing guidance prototype (embedded board + web software)
+- **Stack:** Next.js, Python, C++, Node.js, Tinker Board R2.0, E-ra IoT, LangChain, LLMs
+- **Press:** https://vnexpress.net/sinh-vien-lam-hop-thong-minh-chi-dan-hanh-khach-o-san-bay-4732578.html
 
-Prototype to assist airport passengers (team of 5).
+### 8. Smart Drowning Rescue Bracelet
+Drowning-prevention system (team of 3): edge sensing and automatic buoy deployment with supporting software.
+- **Product:** detect risk and trigger rescue buoy deployment workflow
+- **Stack:** CNN/TensorFlow, Arduino, Next.js, C++, Python, Node.js, Tinker Board R2.0
+- **Article:** https://fit.vaa.edu.vn/Public/Science/ViewPublicRe/Khoa_Cong_Nghe_Thong_Tin_Hoc_Vien_Hang_khong_Viet_Nam/lkJHTy@986.VAA
+<!-- Hidden
+### 9. Cafe POS System — Team of 3
+Multi-tenant point-of-sale system designed for cafe chains with real-time order processing, inventory tracking, role-based access control, and branch-level performance analytics.
+- **Stack:** NestJS, Python, Next.js, React Native, Docker Swarm, GitHub Actions, Terraform, PostgreSQL Replication, Prometheus, Grafana, ELK Stack
+- **Link:** https://github.com/orgs/BPC-POS/repositories
 
-- Next.js, Python, C++, Node.js, Tinker Board R2.0, E-ra IoT, LangChain, LLMs
-- Coverage: https://vnexpress.net/sinh-vien-lam-hop-thong-minh-chi-dan-hanh-khach-o-san-bay-4732578.html
-
-### 4. Smart Drowning Rescue Bracelet
-
-Automatic buoy deployment for drowning prevention (team of 3).
-
-- Deep learning (CNN, TensorFlow), Arduino, Next.js, C++, Python, Node.js, Tinker Board R2.0
-- Article: https://fitvaa.edu.vn/Public/Science/ViewPublicRe/Khoa_Cong_Nghe_Thong_Tin_Hoc_Vien_Hang_khong_Viet_Nam/lkJHTy@986.VAA
-
-### 5. Cafe POS System
-
-Full-featured POS for coffee shops; multi-tenant direction (team of 3).
-
-- NestJS, Python, Next.js, React Native
-- Docker Swarm, GitHub Actions, Terraform, PostgreSQL replication
-- AWS S3, Redis, FCM, Prometheus, Grafana, ELK Stack
-- https://github.com/orgs/BPC-POS/repositories
-
-### 6. AI Music Generation Platform
-
-AI music generation platform (team of 4).
-
-- NestJS, Python, Flask, Next.js, React Native
-- Docker Swarm, GitHub Actions, Apache Kafka, Stable Diffusion
-- AWS S3, PostgreSQL, Redis, Hugging Face
-- https://github.com/orgs/n4music/repositories
-
+### 10. AI Music Generation Platform — Team of 4
+SaaS platform enabling automated music generation and customization from textual prompts, featuring asymmetric worker queues for intensive audio model processing and public model hosting integrations.
+- **Stack:** NestJS, Python, Flask, Next.js, React Native, Docker Swarm, GitHub Actions, Kafka, Stable Diffusion, S3, PG, Redis, HF
+- **Link:** https://github.com/orgs/n4music/repositories
+-->
 ---
 
 ## Education
@@ -168,10 +178,10 @@ Information Technology | 09/2022 - 10/2025
 
 ---
 
-## Awards
+## Awards and activities
 
-- Featured in VnExpress for the Smart Airport project (national coverage)
+- Featured in VnExpress for the Smart Airport project (national media coverage)
 - Potential Prize, IoT Innovation Contest 2024, Nguyen Tat Thanh University
 - Speaker, Arduino Workshop at Youth Science Club, Vietnam Aviation Academy
 - Research Assistant, Vietnam Aviation Academy — ML applications and technical publications
-- Technical Member and Executive Board, Youth Science Club — workshops and projects
+- Technical Member and Executive Board, Youth Science Club — workshops and project coordination
