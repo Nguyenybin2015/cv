@@ -172,7 +172,7 @@
         padding: 0;
         box-shadow: none;
       }
-      a { color: #000; }
+      a { color: #0b57d0; }
     }
   </style>
 </head>
@@ -197,7 +197,7 @@
       <p>
         <b>DevOps and backend engineer</b> with hands-on ownership of production systems from application code to cloud delivery.
         Experienced in <b>Node.js</b> (NestJS, Express, Koa), relational and search data stores, background workers, and object storage.
-        At <b>Estuary Solutions</b>, contributed to e-commerce and loyalty platforms with <b>350k+ active users</b> on loyalty.
+        At <b>Estuary Solutions</b>, contributed to e-commerce, loyalty, and pharmaceutical platforms with <b>350k+ active users</b> on loyalty.
         Operates live GCP products: <a href="https://wordfight.online"><b>WordFight</b></a> (<b>10k+ active users</b> — Cloud Run, Artifact Registry, Firebase Hosting, Cloudflare)
         and <a href="https://ezpic.one"><b>Ezpic</b></a> (Cloud Run, Compute Engine Spot, Firebase Hosting).
         Comfortable with <b>Docker / Swarm / Kubernetes</b>, <b>GitHub Actions</b>, <b>Terraform</b>, observability (Prometheus, Grafana, ELK), and startup cloud ops on <b>GCP + Cloudflare</b>
@@ -212,7 +212,7 @@
         <div class="label">Backend</div>
         <div class="val">
           <b>Node.js</b> — NestJS, Express, Koa, Bun · <b>JavaScript / TypeScript</b> · <b>Python</b> ·
-          REST APIs, auth/authorization, RBAC ·
+          REST &amp; gRPC APIs, auth/authorization, RBAC ·
           <b>PostgreSQL</b>, MySQL, <b>Elasticsearch</b>, Redis · TypeORM, Sequelize ·
           Redis Pub/Sub, MQTT, <b>Apache Kafka</b>, RabbitMQ · Bull Queue, cron jobs
         </div>
@@ -275,13 +275,14 @@
           <span class="role">Backend Developer · <a href="https://estuary.solutions/">Estuary Solutions</a></span>
           <span class="meta">04/2024 – Present · HCMC · On-site · Full-time</span>
         </div>
-        <p class="job-sub">Production e-commerce, loyalty, and industrial logistics systems</p>
+        <p class="job-sub">Production e-commerce, loyalty, pharmaceutical, and industrial logistics systems</p>
         <ul>
           <li>Develop and maintain e-commerce platforms, loyalty programs, and industrial tracking systems serving <b>350k+ and 40k+ active users</b> on loyalty</li>
           <li>Build core loyalty and logistic tracking features: member registration/OTP authentication, referral program, QR code promotional scanning, point-to-product redemptions, real-time leaderboard aggregation, lucky wheel and cooking gamification engines, checkout queues, order return/refund pipelines, dynamic QR code identification, and industrial scanner SDK integrations</li>
           <li>Design and implement REST APIs with <b>NestJS</b>, <b>Express</b>, <b>Koa</b>, and <b>Sequelize</b>; collaborate with product, business, and QA in Agile delivery</li>
           <li>Run high-throughput background processing with <b>Bull/BullMQ</b> and scheduled cron jobs; isolate client API runtimes from async worker/task schedulers to prevent bottlenecks, and build resilient Google Drive CSV sync workers</li>
-          <li>Optimize database schemas and queries on <b>PostgreSQL</b>, <b>MySQL</b>, and <b>Elasticsearch</b> to handle intensive user logs, checkout transaction queues, and production batch lots</li>
+          <li>Optimize database schemas and queries on <b>PostgreSQL</b>, <b>MySQL</b>, and <b>Elasticsearch</b> to handle intensive user logs, checkout transaction queues, and production batch lots; design and implement PostgreSQL materialized views for high-performance reporting query optimization</li>
+          <li>Deploy gRPC for high-performance communication between microservices, and establish application observability and distributed tracing using OpenTelemetry and Jaeger</li>
           <li>Integrate object storage (<b>AWS S3</b>, <b>MinIO</b>, blob storage patterns); apply <b>Docker</b> and <b>Kubernetes</b> for packaging and deployment</li>
           <li>Build internal utilities in <b>Python (Streamlit)</b> for operational and business workflows</li>
         </ul>
@@ -322,7 +323,7 @@
           <span class="meta">Work · Production · Tailoring CRM</span>
         </div>
         <p class="proj-desc">
-          Multi-tenant <b>CRM for bespoke tailoring</b> (Stitch Digital) serving Thailand and Hong Kong. Manages clients, customizable body measurements, order lifecycles, fabric collections, and suppliers.
+          Multi-tenant <b>CRM for bespoke tailoring</b> serving Thailand and Hong Kong. Manages clients, customizable body measurements, order lifecycles, fabric collections, and suppliers.
           AI integration features an in-product <b>AI chatbot</b> (orchestrator + intent/query over CRM data), <b>AI business insights</b> dashboards, and an <b>OCR order/measurement import</b> pipeline
           (Document AI / Vision, field mapping to tenant configs, bulk jobs, review queues). Built as React (Vite) + Express/Prisma/PostgreSQL with Supabase, Auth0, Stripe, Redis, and GCP services.
         </p>
@@ -341,7 +342,7 @@
           <span class="meta">Work · Production · Loyalty System</span>
         </div>
         <p class="proj-desc">
-          Enterprise loyalty platform serving <b>350k+ active users</b> (work project at Estuary Solutions) with automated promotional campaigns, gamification engines, and gift trades.
+          Enterprise loyalty platform serving <b>350k+ active users</b> with automated promotional campaigns, gamification engines, and gift trades.
           Architecture separates client APIs from heavy background queues and schedulers using a multi-service structure to prevent bottlenecks.
         </p>
         <ul>
@@ -357,7 +358,7 @@
           <span class="meta">Work · Production · E-commerce & Loyalty</span>
         </div>
         <p class="proj-desc">
-          Interactive loyalty and shopping application serving <b>40k active users</b> (work project at Estuary Solutions) featuring a custom cooking gamification engine, dynamic achievements, vouchers, and secure checkout pipelines.
+          Interactive loyalty and shopping application serving <b>40k active users</b> featuring a custom cooking gamification engine, dynamic achievements, vouchers, and secure checkout pipelines.
         </p>
         <ul>
           <li><b>Product:</b> In-app cooking mini-game loops, spin-the-wheel rewards, checkout queue controllers to mitigate concurrency spikes, and order returns/refunds tracking.</li>
@@ -372,7 +373,7 @@
           <span class="meta">Work · Production · Logistics System</span>
         </div>
         <p class="proj-desc">
-          High-availability QR tracking and manufacturing integration system (work project at Estuary Solutions) ensuring uninterrupted production lines and seamless logistics tracking.
+          High-availability QR tracking and manufacturing integration system ensuring uninterrupted production lines and seamless logistics tracking.
         </p>
         <ul>
           <li><b>Product:</b> QR generation and scan tracking (supporting Zebra laser scanners and standard cameras), SAP catalog sync, batch lot tracing, and delivery order tracking.</li>
@@ -383,7 +384,22 @@
 
       <div class="proj">
         <div class="proj-head">
-          <span class="name">5. WordFight — <a href="https://wordfight.online">wordfight.online</a></span>
+          <span class="name">5. Pharmaceutical Distribution & Operations System</span>
+          <span class="meta">Work · Production · Pharmaceutical System</span>
+        </div>
+        <p class="proj-desc">
+          Enterprise-grade management system for the pharmaceutical sector optimizing supply chain operations and system observability.
+        </p>
+        <ul>
+          <li><b>Product:</b> Catalog management, inventory tracking, order routing, and distribution workflows.</li>
+          <li><b>Architecture:</b> Implemented gRPC for high-performance communication between internal services, configured distributed tracing with OpenTelemetry and Jaeger to debug bottlenecks, and optimized complex analytics query times using PostgreSQL materialized views.</li>
+          <li><b>Stack:</b> Node.js, gRPC, PostgreSQL, Materialized Views, OpenTelemetry, Jaeger, Docker, GitLab CI/CD</li>
+        </ul>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="name">6. WordFight — <a href="https://wordfight.online">wordfight.online</a></span>
           <span class="meta">Live · GCP · <b>10k+ active users</b></span>
         </div>
         <p class="proj-desc">
@@ -399,7 +415,7 @@
 
       <div class="proj">
         <div class="proj-head">
-          <span class="name">6. Ezpic — <a href="https://ezpic.one">ezpic.one</a></span>
+          <span class="name">7. Ezpic — <a href="https://ezpic.one">ezpic.one</a></span>
           <span class="meta">Live · GCP</span>
         </div>
         <p class="proj-desc">
@@ -415,7 +431,7 @@
 
       <div class="proj">
         <div class="proj-head">
-          <span class="name">7. Smart Airport Passenger Support</span>
+          <span class="name">8. Smart Airport Passenger Support</span>
           <span class="meta">Research / IoT</span>
         </div>
         <p class="proj-desc">
@@ -431,7 +447,7 @@
 
       <div class="proj">
         <div class="proj-head">
-          <span class="name">8. Smart Drowning Rescue Bracelet</span>
+          <span class="name">9. Smart Drowning Rescue Bracelet</span>
           <span class="meta">Research / IoT</span>
         </div>
         <p class="proj-desc">
