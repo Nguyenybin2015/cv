@@ -1,17 +1,17 @@
 # Nguyen Y Bin
 
-**Backend Developer**
+**DevOps Engineer**
 
-nguyenybin2015@gmail.com | (+84) 788 77 9029 | [GitHub](https://github.com/Nguyenybin2015) | [Portfolio](https://www.nibies.space)  
-Ho Chi Minh City, Vietnam
+nguyenybin2015@gmail.com | (+84) 788 77 9029 | [GitHub](https://github.com/Nguyenybin2015) | [Portfolio](https://www.nibies.space) | [LinkedIn](https://www.linkedin.com/in/nguyen-y-bin-%EF%B8%8E0309/)  
+Ho Chi Minh City, Vietnam · On-site / Hybrid / Remote
 
 ## Summary
 
-Backend developer with over 2 years of experience in the Node.js ecosystem, focused on building scalable web applications. Demonstrated success delivering high-performance e-commerce platforms and loyalty systems supporting over 150,000 active users. Strong skills in API design, database optimization, and system reliability.
+Backend and DevOps engineer focused on Node.js systems, scalable web apps, and cloud infrastructure. Built e-commerce and loyalty backends (loyalty: 350k+ active users). Live products on GCP: [wordfight.online](https://wordfight.online) (10k+ active users), [ezpic.one](https://ezpic.one).
 
 ---
 
-## Technical Skills
+## Skills
 
 ### Backend
 
@@ -20,107 +20,158 @@ Backend developer with over 2 years of experience in the Node.js ecosystem, focu
 - Databases: PostgreSQL, MySQL, Elasticsearch, Redis
 - ORMs: TypeORM, Sequelize
 - Message brokers: Redis Pub/Sub, MQTT, Apache Kafka, RabbitMQ
+- Background jobs: Bull Queue, cron
 
-### DevOps & Cloud
+### DevOps and Cloud
 
-- Containerization and orchestration: Docker, Kubernetes, Docker Swarm
-- Cloud: AWS (S3, EC2, Lambda), MinIO, Blob Storage
+- Containers: Docker, Docker Compose, Docker Swarm, Kubernetes
+- Cloud: GCP (Cloud Run, Compute Engine Spot, Artifact Registry, Firebase Hosting), AWS (S3, EC2, Lambda), MinIO
+- Edge / hosting: Cloudflare, Firebase Hosting
 - CI/CD: GitHub Actions, ArgoCD
-- Monitoring and observability: Prometheus, Grafana, ELK Stack
-- Infrastructure as code: Terraform; hybrid cloud deployments
+- Monitoring: Prometheus, Grafana, ELK Stack
+- IaC: Terraform
 
 ### Additional
 
 - Frontend: React, Next.js, React Native, Tailwind CSS
-- Tools: Git, Postman, Swagger, Bull Queue, cron
+- Tools: Git, Postman, Swagger, Supabase
 - Languages: Vietnamese (native), English (professional)
 
 ---
 
 ## Experience
 
-**Backend Developer** | Estuary Solutions | 04/2024 - Present
+### Co-founder and CTO · [Builden](http://builden.com.vn/)
 
-- Develop and maintain e-commerce platforms and loyalty programs serving over 150,000 active users
-- Design and implement RESTful APIs using NestJS, Koa, and Express
-- Implement database schemas and optimize queries in PostgreSQL, MySQL, and Elasticsearch
-- Manage background processing with Bull Queue and schedule tasks with cron
-- Integrate object storage solutions (AWS S3, MinIO, Blob storage)
-- Apply containerization and orchestration practices using Docker and Kubernetes
-- Build small utilities and tools in Python (Streamlit) for internal workflows
-- Work in Agile teams collaborating with product, business, and QA stakeholders
+**04/2026 - Present** · Ho Chi Minh City, Vietnam
 
-**Remote Fullstack Developer** | Stitch Digital Solutions Limited | 11/2025 - Present
+- Lead tech for an AI app studio: architecture, GCP setup, delivery
+- Cloud credits: Google Cloud 2000 USD; Cloudflare for Startups 10000 USD
+- Set up CI/CD, environments, monitoring
+- Containerize services; manage config, secrets, storage
 
-- Worked remotely on fullstack features for Stitch, a company transforming Thailand and Hong Kong's bespoke tailoring industry by delivering tailored CRM and Business Intelligence solutions.
-- Implemented user-facing interfaces and server-side APIs using Next.js and Express.
-- Integrated Supabase for authentication, real-time data, and storage; implemented database models and access controls.
-- Built OCR and AI-assisted document processing pipelines to extract and normalize customer measurement and order data.
-- Collaborated with product and BI teams to deliver CRM features and analytics dashboards; contributed to production CI/CD and monitoring setups.
-- Communicated across distributed teams to define requirements, plan sprints, and deliver incremental releases.
+<!-- Temporarily hidden — BASO Technologies
+### Founder · BASO Technologies (Motorcycle Rescue Platform)
+**02/2026 - Present** · Ho Chi Minh City, Vietnam
 
-**Freelance Backend Developer & Research Assistant** | Self-employed & Vietnam Aviation Academy | 08/2023 - 03/2024
+- Backend/platform for motorcycle rescue marketplace
+- Plan service boundaries, data, and ops for dispatch/support
+-->
 
-- Delivered backend solutions for small businesses using Node.js and Python
-- Participated in technology competitions and IoT innovation projects
-- Conducted research on machine learning applications for aviation systems
-- Developed prototypes for Smart Airport and Smart Drowning Rescue projects
-- Featured in VnExpress for the Smart Airport project
-- Collaborated on funded research projects and technical publications
+### Full Stack Engineer · [Stitch Digital Solutions Limited](https://www.stitchcrm.services/)
 
-**Intern Backend Developer** | ePlus Technology Solutions | 04/2023 - 07/2023
+**11/2025 - Present** · Hong Kong SAR · Remote
 
-- Implemented RESTful APIs for authentication, two-factor authentication, and banking services
-- Implemented role-based access control and user authorization
-- Designed and maintained MySQL database schemas
-- Performed data crawling and web scraping tasks with anti-bot considerations
+- Fullstack features for Stitch CRM and BI for bespoke tailoring (Thailand and Hong Kong)
+- Next.js and Express; Supabase for auth, realtime data, and storage
+- OCR and AI document pipelines for measurements and orders
+- Production CI/CD and monitoring; work with product and BI across distributed teams
+
+### Backend Developer · [Estuary Solutions](https://estuary.solutions/)
+
+**04/2024 - Present** · Ho Chi Minh City, Vietnam · On-site
+
+- E-commerce and loyalty platforms; loyalty serving 350k+ active users
+- REST APIs with NestJS, Koa, and Express
+- Schemas and query optimization on PostgreSQL, MySQL, Elasticsearch
+- Bull Queue and cron for background jobs
+- AWS S3, MinIO; Docker and Kubernetes
+- Python (Streamlit) internal tools; Agile with product, business, and QA
+
+### Freelance Backend Developer and Research Assistant · Self-employed and Vietnam Aviation Academy
+
+**08/2023 - 03/2024**
+
+- Backend solutions for SMBs with Node.js and Python
+- Tech competitions and IoT projects
+- Research on ML for aviation systems
+- Prototypes: Smart Airport and Smart Drowning Rescue
+- Smart Airport featured on VnExpress
+- Funded research and technical publications
+
+### Intern Backend Developer · ePlus Technology Solutions
+
+**04/2023 - 07/2023** · Ho Chi Minh City · On-site
+
+- REST APIs for auth, 2FA, and banking-related services
+- RBAC and user authorization
+- MySQL schemas
+- Data crawling / scraping with anti-bot considerations
 
 ---
 
 ## Projects
 
-**Cafe POS System** | 01/2025 - 03/2025
-Built a full-featured POS system for coffee shops with plans for a multi-tenant architecture to support multiple businesses.
+### 1. WordFight — [wordfight.online](https://wordfight.online)
 
-- Team size: 3
-- Technologies: Microservices (NestJS, Python), Next.js, React Native, Docker Swarm, GitHub Actions, Terraform, PostgreSQL replication, AWS S3, Redis, FCM, Prometheus, Grafana, ELK Stack
-- Repositories: https://github.com/orgs/BPC-POS/repositories
+Online word game (Vietnamese / English). 10k+ active users. Live on GCP.
 
-**AI Music Generation Platform** | 11/2024
-Developed an AI platform for music generation.
+- Cloud Run (backend)
+- Artifact Registry (images)
+- Firebase Hosting (frontend)
+- Cloudflare (DNS / CDN)
 
-- Team size: 4
-- Technologies: Microservices (NestJS, Python), Next.js, React Native, Docker Swarm, GitHub Actions, Apache Kafka, Stable Diffusion, AWS S3, PostgreSQL, Redis, Flask, Hugging Face
-- Repositories: https://github.com/orgs/n4music/repositories
+### 2. Ezpic — [ezpic.one](https://ezpic.one)
 
-**Smart Airport Passenger Support System** | 01/2024 - 04/2024
-Prototype system to assist airport passengers.
+Image tools: remove background/objects, enhance, compress, convert. Live on GCP.
 
-- Team size: 5
-- Technologies: Next.js, Python, C++, Node.js, Tinker Board R2.0, E-ra IoT, LangChain, LLMs
+- Cloud Run
+- Compute Engine Spot VMs
+- Firebase Hosting
+
+### 3. Smart Airport Passenger Support
+
+Prototype to assist airport passengers (team of 5).
+
+- Next.js, Python, C++, Node.js, Tinker Board R2.0, E-ra IoT, LangChain, LLMs
 - Coverage: https://vnexpress.net/sinh-vien-lam-hop-thong-minh-chi-dan-hanh-khach-o-san-bay-4732578.html
 
-**Smart Drowning Rescue Bracelet** | 01/2024 - 10/2024
-Designed an automatic buoy deployment system for drowning prevention.
+### 4. Smart Drowning Rescue Bracelet
 
-- Team size: 3
-- Technologies: Deep learning (CNN, TensorFlow), Arduino, Next.js, C++, Python, Node.js, Tinker Board R2.0
+Automatic buoy deployment for drowning prevention (team of 3).
+
+- Deep learning (CNN, TensorFlow), Arduino, Next.js, C++, Python, Node.js, Tinker Board R2.0
 - Article: https://fitvaa.edu.vn/Public/Science/ViewPublicRe/Khoa_Cong_Nghe_Thong_Tin_Hoc_Vien_Hang_khong_Viet_Nam/lkJHTy@986.VAA
+
+### 5. Cafe POS System
+
+Full-featured POS for coffee shops; multi-tenant direction (team of 3).
+
+- NestJS, Python, Next.js, React Native
+- Docker Swarm, GitHub Actions, Terraform, PostgreSQL replication
+- AWS S3, Redis, FCM, Prometheus, Grafana, ELK Stack
+- https://github.com/orgs/BPC-POS/repositories
+
+### 6. AI Music Generation Platform
+
+AI music generation platform (team of 4).
+
+- NestJS, Python, Flask, Next.js, React Native
+- Docker Swarm, GitHub Actions, Apache Kafka, Stable Diffusion
+- AWS S3, PostgreSQL, Redis, Hugging Face
+- https://github.com/orgs/n4music/repositories
 
 ---
 
 ## Education
 
-**Vietnam Aviation Academy** | Ho Chi Minh City, Vietnam
-Information Technology | 2022 - 2025
-GPA: 3.02 / 4.0
+**Vietnam Aviation Academy** | Ho Chi Minh City, Vietnam  
+Information Technology | 09/2022 - 10/2025
 
 ---
 
-## Awards and Honors
+## Certifications
+
+- [Google Cloud Fundamentals: Core Infrastructure](https://www.skills.google/public_profiles/1f49a6a4-bff5-43b1-9512-105087f32a80/badges/23801352) — Google · 04/2026 · ID 23801352
+- [Developing a Google SRE Culture](https://www.skills.google/public_profiles/1f49a6a4-bff5-43b1-9512-105087f32a80/badges/23801468) — Google · 04/2026 · ID 23801468
+- [Claude Code in Action](https://verify.skilljar.com/c/re78ht8rutgx) — Anthropic Education · 02/2026
+
+---
+
+## Awards
 
 - Featured in VnExpress for the Smart Airport project (national coverage)
 - Potential Prize, IoT Innovation Contest 2024, Nguyen Tat Thanh University
 - Speaker, Arduino Workshop at Youth Science Club, Vietnam Aviation Academy
-- Research Assistant, Vietnam Aviation Academy — machine learning applications and technical publications
-- Technical Member & Executive Board, Youth Science Club — organizing workshops and managing projects
+- Research Assistant, Vietnam Aviation Academy — ML applications and technical publications
+- Technical Member and Executive Board, Youth Science Club — workshops and projects
