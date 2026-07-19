@@ -1,13 +1,13 @@
 # Nguyen Y Bin
 
-**Backend Developer**
+**Backend Engineer**
 
 nguyenybin2015@gmail.com | (+84) 788 77 9029 | [GitHub](https://github.com/Nguyenybin2015) | [Portfolio](https://www.nibies.space)  
 Ho Chi Minh City, Vietnam
 
 ## Summary
 
-Backend developer with over 2 years of experience in the Node.js ecosystem, focused on building scalable web applications. Demonstrated success delivering high-performance e-commerce platforms and loyalty systems supporting over 150,000 active users. Strong skills in API design, database optimization, and system reliability.
+Backend engineer with hands-on experience building scalable web applications and microservices in the Node.js ecosystem. Proficient in NestJS, Express, Koa, relational and search data stores (PostgreSQL, MySQL, Elasticsearch, Redis), background workers, and object storage integration. At Estuary Solutions, contributed to e-commerce, loyalty, and pharmaceutical platforms serving 350k+ active users. Co-founder at Builden, leading product backends and cloud delivery for AI application studio. Experienced with Docker / Kubernetes, CI/CD pipelines, Terraform, and observability (Prometheus, Grafana, ELK). Focus: performant APIs, reliable services, and scalable backend architecture.
 
 ---
 
@@ -18,37 +18,54 @@ Backend developer with over 2 years of experience in the Node.js ecosystem, focu
 - Node.js (NestJS, Express, Koa, Bun)
 - Languages: JavaScript, TypeScript, Python
 - Databases: PostgreSQL, MySQL, Elasticsearch, Redis
-- ORMs: TypeORM, Sequelize
+- ORMs: TypeORM, Sequelize, Prisma
 - Message brokers: Redis Pub/Sub, MQTT, Apache Kafka, RabbitMQ
 
-### DevOps & Cloud
+### Infrastructure
 
-- Containerization and orchestration: Docker, Kubernetes, Docker Swarm
-- Cloud: AWS (S3, EC2, Lambda), MinIO, Blob Storage
+- Containerization and orchestration: Docker, Docker Swarm, Kubernetes
+- Cloud: GCP (Cloud Run, Compute Engine, Artifact Registry, Firebase Hosting), AWS (S3, EC2, Lambda), MinIO, Cloudflare
 - CI/CD: GitHub Actions, ArgoCD
-- Monitoring and observability: Prometheus, Grafana, ELK Stack
-- Infrastructure as code: Terraform; hybrid cloud deployments
+- Infrastructure as code: Terraform
+
+### Monitoring
+
+- Prometheus, Grafana, ELK Stack, OpenTelemetry, Jaeger
+- SLA/SLO metrics, multi-env promotion patterns
 
 ### Additional
 
-- Frontend: React, Next.js, React Native, Tailwind CSS
-- Tools: Git, Postman, Swagger, Bull Queue, cron
-- Languages: Vietnamese (native), English (professional)
+- Frontend: React, Next.js, React Native, Vite, Tailwind CSS
+- Tools: Git, Postman, Swagger, Streamlit
+- Languages: Vietnamese (native), English
 
 ---
 
 ## Experience
 
+**Co-founder** | Builden | 04/2026 - Present
+
+- Technical leadership for an AI application studio — product backends, cloud, and delivery standards
+- Define technical architecture and release standards for multi-client AI products
+- Migrate legacy infrastructure to GCP, utilizing GCP ($2,000) and Cloudflare ($10,000) startup credits
+- Optimize CI/CD pipelines and integrate Playwright testing, reducing testing infrastructure costs by 60%
+- Formulate SLA/SLO metrics targeting 99.9% uptime with Docker/Kubernetes container monitoring and automated database backups
+
+**Full Stack Engineer** | Stitch Digital Solutions Limited | 11/2025 - Present
+
+- Worked remotely on fullstack features for Stitch, a company transforming Thailand and Hong Kong's bespoke tailoring industry by delivering tailored CRM and Business Intelligence solutions.
+- Implemented user-facing interfaces and server-side APIs using Next.js and Express.
+- Integrated Supabase for authentication, real-time data, and storage; implemented database models and access controls.
+- Built OCR and AI-assisted document processing pipelines to extract and normalize customer measurement and order data.
+- Collaborated with product and BI teams to deliver CRM features and analytics dashboards; contributed to production CI/CD and monitoring setups.
+
 **Backend Developer** | Estuary Solutions | 04/2024 - Present
 
-- Develop and maintain e-commerce platforms and loyalty programs serving over 150,000 active users
-- Design and implement RESTful APIs using NestJS, Koa, and Express
-- Implement database schemas and optimize queries in PostgreSQL, MySQL, and Elasticsearch
-- Manage background processing with Bull Queue and schedule tasks with cron
-- Integrate object storage solutions (AWS S3, MinIO, Blob storage)
-- Apply containerization and orchestration practices using Docker and Kubernetes
-- Build small utilities and tools in Python (Streamlit) for internal workflows
-- Work in Agile teams collaborating with product, business, and QA stakeholders
+- Develop and maintain e-commerce, loyalty, and logistic systems serving 350k+ and 40k+ active users
+- Design and implement REST/gRPC APIs using NestJS and Express
+- Optimize database schemas in PostgreSQL, MySQL, and Elasticsearch
+- Configure OpenTelemetry observability and monitoring
+- Engineer high-throughput background queues using Bull/BullMQ and Google Drive CSV sync workers
 
 **Remote Fullstack Developer** | Stitch Digital Solutions Limited | 11/2025 - Present
 
@@ -79,48 +96,60 @@ Backend developer with over 2 years of experience in the Node.js ecosystem, focu
 
 ## Projects
 
-**Cafe POS System** | 01/2025 - 03/2025
-Built a full-featured POS system for coffee shops with plans for a multi-tenant architecture to support multiple businesses.
+### CRM Domain
 
-- Team size: 3
-- Technologies: Microservices (NestJS, Python), Next.js, React Native, Docker Swarm, GitHub Actions, Terraform, PostgreSQL replication, AWS S3, Redis, FCM, Prometheus, Grafana, ELK Stack
-- Repositories: https://github.com/orgs/BPC-POS/repositories
+**Stitch CRM Platform** | Work | stitchcrm.services
+Multi-tenant CRM for bespoke tailoring (Thailand & Hong Kong) with React, TypeScript, Vite, Express, Prisma, PostgreSQL, Supabase, Auth0, Stripe, Redis, GCS, Docker.
 
-**AI Music Generation Platform** | 11/2024
-Developed an AI platform for music generation.
+**High-Traffic Loyalty & Gamification Platform** | Work | 350k+ active users
+Enterprise loyalty CRM platform with automated promotional campaigns, gamification engines, and gift trades. Stack: NestJS, TypeScript, PostgreSQL, MySQL, Redis, Bull Queue, Docker.
 
-- Team size: 4
-- Technologies: Microservices (NestJS, Python), Next.js, React Native, Docker Swarm, GitHub Actions, Apache Kafka, Stable Diffusion, AWS S3, PostgreSQL, Redis, Flask, Hugging Face
-- Repositories: https://github.com/orgs/n4music/repositories
+**Gamified E-Commerce & Loyalty Platform** | Work | 40k+ active users
+Interactive loyalty and shopping application with custom cooking gamification engine. Stack: Node.js, Express, Sequelize, PostgreSQL, Redis, Bull Queue, Docker.
 
-**Smart Airport Passenger Support System** | 01/2024 - 04/2024
-Prototype system to assist airport passengers.
+### HRM Domain
 
-- Team size: 5
-- Technologies: Next.js, Python, C++, Node.js, Tinker Board R2.0, E-ra IoT, LangChain, LLMs
-- Coverage: https://vnexpress.net/sinh-vien-lam-hop-thong-minh-chi-dan-hanh-khach-o-san-bay-4732578.html
+**Multi-Tenant HRM & Resource Planner** | Work
+Employee portal, shift tracking, automated scheduling notifications, and RBAC. Stack: Node.js, NestJS, React, PostgreSQL, Redis, Bull Queue, Docker, GCP.
 
-**Smart Drowning Rescue Bracelet** | 01/2024 - 10/2024
-Designed an automatic buoy deployment system for drowning prevention.
+### POS Domain
 
-- Team size: 3
-- Technologies: Deep learning (CNN, TensorFlow), Arduino, Next.js, C++, Python, Node.js, Tinker Board R2.0
-- Article: https://fitvaa.edu.vn/Public/Science/ViewPublicRe/Khoa_Cong_Nghe_Thong_Tin_Hoc_Vien_Hang_khong_Viet_Nam/lkJHTy@986.VAA
+**Multi-Tenant Cafe POS System** | Work
+Point-of-sale system for cafe chains with real-time order processing, inventory tracking, and branch-level analytics. Stack: NestJS, Next.js, React Native, Docker Swarm, GitHub Actions, Terraform, PostgreSQL, Prometheus, Grafana.
+
+### Other Domains
+
+**Industrial QR Tracking & Logistics System** | Work
+High-availability QR tracking and manufacturing integration system. Stack: NestJS, TypeScript, TypeORM, PostgreSQL, Redis, BullMQ, Google Drive API, Docker.
+
+**Pharmaceutical Distribution & Operations System** | Work
+Enterprise-grade management system for the pharmaceutical sector. Stack: Node.js, gRPC, PostgreSQL, OpenTelemetry, Jaeger, Docker.
+
+**WordFight** | Live | wordfight.online | 10k+ active users
+Online multiplayer word game deployed on GCP Cloud Run with Firebase Hosting and Cloudflare.
+
+**Ezpic** | Live | ezpic.one
+AI-assisted image editing web tool utilizing Cloud Run and Compute Engine Spot VMs.
 
 ---
 
 ## Education
 
 **Vietnam Aviation Academy** | Ho Chi Minh City, Vietnam
-Information Technology | 2022 - 2025
-GPA: 3.02 / 4.0
+Bachelor's track — Information Technology | 09/2022 – 10/2025
+
+## Certifications
+
+- [Google Cloud Fundamentals: Core Infrastructure](https://www.skills.google/public_profiles/1f49a6a4-bff5-43b1-9512-105087f32a80/badges/23801352) — Google · 04/2026
+- [Developing a Google SRE Culture](https://www.skills.google/public_profiles/1f49a6a4-bff5-43b1-9512-105087f32a80/badges/23801468) — Google · 04/2026
+- [Claude Code in Action](https://verify.skilljar.com/c/re78ht8rutgx) — Anthropic Education · 02/2026
 
 ---
 
-## Awards and Honors
+## Awards and Activities
 
-- Featured in VnExpress for the Smart Airport project (national coverage)
+- Featured in VnExpress for the Smart Airport project (national media coverage)
 - Potential Prize, IoT Innovation Contest 2024, Nguyen Tat Thanh University
 - Speaker, Arduino Workshop at Youth Science Club, Vietnam Aviation Academy
-- Research Assistant, Vietnam Aviation Academy — machine learning applications and technical publications
-- Technical Member & Executive Board, Youth Science Club — organizing workshops and managing projects
+- Research Assistant, Vietnam Aviation Academy — ML applications and technical publications
+- Technical Member & Executive Board, Youth Science Club — workshops and project coordination
