@@ -30,7 +30,7 @@ DevOps and backend engineer with hands-on ownership of production systems from a
 - GCP: Cloud Run, Compute Engine Spot, Artifact Registry, Firebase Hosting
 - AWS: S3, EC2, Lambda; MinIO
 - Edge / hosting: Cloudflare (DNS / CDN / edge)
-- CI/CD: GitHub Actions, ArgoCD
+- CI/CD: GitHub Actions, ArgoCD, Playwright
 - Monitoring: Prometheus, Grafana, ELK Stack
 - IaC: Terraform; multi-env promotion patterns
 
@@ -51,10 +51,10 @@ DevOps and backend engineer with hands-on ownership of production systems from a
 Technical leadership for an AI application studio — product backends, cloud, and delivery standards.
 
 - Define technical architecture and delivery standards for multi-client AI products; own service boundaries, environments, and release habits
-- Design GCP-oriented cloud layout for studio workloads; align hosting, edge, and app services for fast iteration
+- Design GCP-oriented cloud layout and migrate legacy infrastructure to GCP, consolidating studio workloads and leveraging cloud credits
 - Secured and apply startup cloud credits: Google Cloud **2000 USD** and Cloudflare for Startups **10000 USD** for production hosting, edge, and cloud usage
-- Establish CI/CD, environment separation (dev / staging / prod patterns), containerized runtimes, secrets/config handling, and basic observability
-- Coordinate product and engineering priorities so infrastructure supports reliable client delivery
+- Optimize CI/CD pipelines and integrate automated Playwright testing, reducing testing infrastructure costs by 60%
+- Formulate SLA/SLO metrics targeting 99.9% uptime; implement Docker/Kubernetes container monitoring and automated database backup strategies to ensure resilient client delivery
 
 ### Full Stack Engineer · [Stitch Digital Solutions Limited](https://www.stitchcrm.services/)
 **11/2025 - Present** · Hong Kong SAR · Remote
